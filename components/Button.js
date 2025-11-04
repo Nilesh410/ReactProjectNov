@@ -1,9 +1,9 @@
 
 
-const Button=({imageurl}) =>{
+const Button=({imageurl,buttonName,clickHandler}) =>{
   return (
-    <button>
-        <img src={imageurl} alt='leftimg'/>
+    <button onClick={clickHandler} title={buttonName}>
+        <img src={imageurl} alt={buttonName}/>
     </button>
   )
 }

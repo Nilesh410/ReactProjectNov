@@ -1,12 +1,12 @@
 import React from 'react'
 
-const AppleBasket = ({applecount,BasketName}) => {
+const AppleBasket = ({applecount,basketName}) => {
   return (
     <div className='basket'>
         <h1>
             <span>{applecount} Apple</span>            
-            <p>{BasketName}</p>
         </h1>
+        <p>{basketName}</p>
     </div>
   )
 }
