@@ -1,16 +1,22 @@
 import { useState } from "react"
 
+const states=[1]
 const Count = () => {
-const [count,stateCount]=useState(0)
-console.log("Rerendering")
+   const [count,setCount]=useState(0)
+   
+   
+   console.log("Rerendering")
 
  const increment=()=>{
           
-          stateCount(count+1)
+          // console.log(count)
+          setCount(count+1)
+          // console.log(count)
+          
        }
 
   return (
-    <div>
+    <div style={{textAlign:'center'}}>
        <h1>{count}</h1>
        <button onClick={increment}>Increment</button> 
     </div>
